@@ -6,7 +6,7 @@ Writeup ini mendokumentasikan proses analisis, eksploitasi, serta teknik yang di
 
 ---
 
-## 🔍 Cakupan Materi
+# 🔍 Cakupan Materi
 
 - 🌐 Web Exploitation  
   (XSS, IDOR, LFI, Command Injection, RCE)
